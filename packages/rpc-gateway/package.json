@@ -1,0 +1,21 @@
+{
+  "name": "rpc-gateway",
+  "version": "1.0.0",
+  "dependencies": {
+    "@hono/node-server": "^1.19.7",
+    "@intmax2-gateway/shared": "workspace:*",
+    "hono": "^4.10.8"
+  },
+  "scripts": {
+    "start": "node dist/index.js",
+    "dev": "tsx watch --env-file=./../../.env src/index.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}
