@@ -346,7 +346,7 @@ __metadata:
     pino: "npm:^10.1.0"
     pino-pretty: "npm:^13.1.3"
     typescript: "npm:^5.9.3"
-    viem: "npm:^2.41.2"
+    viem: "npm:^2.45.2"
     vitest: "npm:^3.2.4"
     zod: "npm:4.1.13"
   languageName: unknown
@@ -2275,9 +2275,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"viem@npm:^2.41.2":
-  version: 2.44.4
-  resolution: "viem@npm:2.44.4"
+"viem@npm:^2.45.2":
+  version: 2.45.2
+  resolution: "viem@npm:2.45.2"
   dependencies:
     "@noble/curves": "npm:1.9.1"
     "@noble/hashes": "npm:1.8.0"
@@ -2292,7 +2292,7 @@ __metadata:
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/046eec6871f7ffba466bd579f5836710477078ec53390ace96a6c815f37c336b6cca6c605725aaba3fb919eb186199ebab9840aef08facfe8a8bf5e636506f73
+  checksum: 10c0/3823a121140a041dee335a4dd72d649086b2e0de3a7a35a06edfeb58d0bd8665f0b07fa8b070915d25383fe69ca6cbe2e3dec62d174308681f58881b1a09b302
   languageName: node
   linkType: hard
 
