@@ -2,7 +2,7 @@
   "name": "rpc-gateway",
   "version": "1.0.0",
   "dependencies": {
-    "@hono/node-server": "^1.19.7",
+    "@hono/node-server": "^1.19.11",
     "@intmax2-gateway/shared": "workspace:*",
     "hono": "^4.10.8"
   },
